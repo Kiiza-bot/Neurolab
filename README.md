@@ -1,0 +1,1 @@
+This is a laboratory that will enable anyone to create neural networks and train it on whatever they want and at the same time help them with visual effects on how the neural network itself is learning 
